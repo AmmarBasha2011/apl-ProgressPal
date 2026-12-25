@@ -1,0 +1,20 @@
+{
+  "name": "ProgressPal",
+  "package": "ProgressPal",
+  "version": "1.0.0",
+  "title": "مكتبة ProgressPal للغة APL",
+  "description": "مكتبة ProgressPal للغة APL. كلمات عربية للغة APL تلف حزمة ProgressPal.",
+  "entry": "ProgressPal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ProgressPal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ProgressPal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ProgressPal"
+}
