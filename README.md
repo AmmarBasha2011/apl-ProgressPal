@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة ProgressPal للغة APL
 
 مكتبة ProgressPal للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ProgressPal`.
